@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân</title>
+</head>
+<body>
+
+    <header>
+        <h1>Trang Web Giới Thiệu Bản Thân</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Sở thích</h2>
+            <ul>
+                <li>Chơi game</li>
+                <li>Xem phim</li>
+                <li>Lập trình</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Hình ảnh</h2>
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400" alt="Ảnh 1" width="300">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400" alt="Ảnh 2" width="300">
+
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=400" alt="Ảnh 3" width="300">
+
+        </section>
+
+        <section>
+            <h2>Website tham khảo</h2>
+
+            <a href="https://www.w3schools.com" target="_blank">
+                Truy cập W3Schools
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Bài tập HTML</p>
+    </footer>
+
+</body>
+</html>
